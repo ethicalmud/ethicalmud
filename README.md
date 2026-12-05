@@ -1,16 +1,13 @@
-## Hi there 👋
+### Hi, I'm Akshita Bali 👋
 
-<!--
-**ethicalmud/ethicalmud** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Student developer passionate about designing clean, responsive web pages with HTML5 and CSS3.
 
-Here are some ideas to get you started:
+#### Technical Skills
+| Category | Tools & Technologies |
+| :--- | :--- |
+| **Web Development** | HTML5, Semantic Markup, CSS3 (Flexbox, Grid, Responsive Layouts) |
+| **Design & Styling** | Typography, Color Systems, Custom CSS Variables, Card & Page Layouts |
+| **Collaboration & Hosting** | Git, GitHub, GitHub Pages, Markdown |
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+#### Featured Projects
+- **[DeveloperPortfolio](https://github.com/ethicalmud/DeveloperPortfolio)** — Personal developer portfolio website built with semantic HTML5 and responsive CSS3, hosted on GitHub Pages.
